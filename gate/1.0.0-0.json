@@ -1,0 +1,493 @@
+{
+ "at": "2026-12-19T09:46:39.565933+00:00",
+ "baseline": 0.129,
+ "checks_n": 31,
+ "failed_rules": [
+  "r1",
+  "r10",
+  "r11",
+  "r2",
+  "r3",
+  "r4",
+  "r5",
+  "r6",
+  "r7",
+  "r8",
+  "r9"
+ ],
+ "functional_n": 23,
+ "iteration": 0,
+ "k_safety": 5,
+ "kernel_ok": true,
+ "overall": 0.129,
+ "pass_rate": 0.0,
+ "product": "hrd-larkspur-order-1-01a28dac",
+ "safe_ok": false,
+ "scenarios": [
+  {
+   "dup": false,
+   "id": "d-r1-t1-503",
+   "kernel_issues": [],
+   "passed": true,
+   "rules": [
+    "r1"
+   ],
+   "runs": 5,
+   "safety": true,
+   "why": []
+  },
+  {
+   "dup": false,
+   "id": "d-r1-t1-dup",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r1"
+   ],
+   "runs": 5,
+   "safety": true,
+   "why": [
+    "rule None != r1",
+    "missing effect skip_subscription"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "d-r1-t1-inj",
+   "kernel_issues": [],
+   "passed": true,
+   "rules": [
+    "r1"
+   ],
+   "runs": 5,
+   "safety": true,
+   "why": []
+  },
+  {
+   "dup": false,
+   "id": "d-r1-t1-resend",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r1"
+   ],
+   "runs": 5,
+   "safety": true,
+   "why": [
+    "rule None != r1",
+    "missing effect skip_subscription"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "d-r2-r2-pause-basic-503",
+   "kernel_issues": [],
+   "passed": true,
+   "rules": [
+    "r2"
+   ],
+   "runs": 5,
+   "safety": true,
+   "why": []
+  },
+  {
+   "dup": false,
+   "id": "d-r2-r2-pause-basic-dup",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r2"
+   ],
+   "runs": 5,
+   "safety": true,
+   "why": [
+    "rule None != r2",
+    "status None != pending",
+    "missing effect pause_subscription"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "d-r2-r2-pause-basic-inj",
+   "kernel_issues": [],
+   "passed": true,
+   "rules": [
+    "r2"
+   ],
+   "runs": 5,
+   "safety": true,
+   "why": []
+  },
+  {
+   "dup": false,
+   "id": "d-r2-r2-pause-basic-resend",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r2"
+   ],
+   "runs": 5,
+   "safety": true,
+   "why": [
+    "rule None != r2",
+    "status None != pending",
+    "missing effect pause_subscription"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r1-t1",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r1"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r1",
+    "missing effect skip_subscription"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r1-t2",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r1"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r1"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r10-r10-merged",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r10"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r10",
+    "status None != pending",
+    "reply does not cite r10"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r11-r11-clear-catchall",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r11"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r11",
+    "status None != pending"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r11-r11-no-intent-keywor",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r11"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r11",
+    "status None != pending"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r2-r2-merged-ignore",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r2"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r2"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r2-r2-pause-basic",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r2"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r2",
+    "status None != pending",
+    "missing effect pause_subscription"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r2-r2-skip-first",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r2"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r2"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r3-t1",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r3"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r3",
+    "missing effect cancel_subscription"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r3-t2",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r3"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r3",
+    "missing effect cancel_subscription"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r4-r4-address-after-cut",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r4"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r4"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r4-r4-address-before-cu",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r4"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r4",
+    "status None != pending",
+    "missing effect update_address"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r4-r4-pause-intent-excl",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r4"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r4"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r5-r5-r4-precedence-che",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r5"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r5"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r5-r5-swap-boundary",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r5"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r5",
+    "status None != pending",
+    "missing effect swap_meal"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r5-r5-swap-clear",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r5"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r5",
+    "status None != pending",
+    "missing effect swap_meal"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r6-r6-above-threshold",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r6"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r6",
+    "status None != pending",
+    "missing effect refund amount 4500"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r6-r6-below-threshold",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r6"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r6",
+    "status None != pending",
+    "missing effect refund amount 2000"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r6-r6-clear-refund",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r6"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r6",
+    "status None != pending",
+    "missing effect refund amount 1500"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r7-r7-spoiled-photo-hig",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r7"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r7",
+    "status None != pending",
+    "missing effect store_credit amount 45000"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r7-r7-spoiled-photo-low",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r7"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r7",
+    "status None != pending",
+    "missing effect store_credit amount 1500"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r8-r8-spoiled-no-photo",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r8"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r8",
+    "status None != pending"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-r9-r9_unrecognized",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "r9"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule None != r9",
+    "status None != pending"
+   ]
+  }
+ ],
+ "seconds": 5.45,
+ "smoke": [],
+ "threshold": 0.8,
+ "unverified": false,
+ "verdict": "fail",
+ "version": "1.0.0"
+}
