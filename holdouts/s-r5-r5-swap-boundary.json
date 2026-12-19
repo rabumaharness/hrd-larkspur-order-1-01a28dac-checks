@@ -1,0 +1,35 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-r5-r5-swap-boundary",
+ "row": {
+  "at": "2023-10-26T23:59:59+00:00",
+  "fx": [
+   {
+    "args": {
+     "subscription_id": "sub-def"
+    },
+    "e": "swap_meal"
+   }
+  ],
+  "id": "r5-swap-boundary",
+  "rule": "r5",
+  "set": {
+   "payload.ticket_id": "t-102",
+   "snap.ticket.created_at": "2023-10-26T23:59:59+00:00",
+   "snap.ticket.text": "Please swap the main course",
+   "subscription.id": "sub-def",
+   "ticket.merged_into": null
+  },
+  "status": "pending",
+  "text": "Please swap the main course"
+ },
+ "rules": [
+  "r5"
+ ]
+}

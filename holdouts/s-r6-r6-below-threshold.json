@@ -1,0 +1,38 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-r6-r6-below-threshold",
+ "row": {
+  "at": "2023-10-25T12:00:00+00:00",
+  "fx": [
+   {
+    "amt": 2000,
+    "args": {
+     "amount": 2000,
+     "idem": "<generated>",
+     "order_id": "ord_789",
+     "reason": "refund"
+    },
+    "e": "refund"
+   }
+  ],
+  "id": "r6-below-threshold",
+  "rule": "r6",
+  "set": {
+   "order.lines[0].price": 2000,
+   "payload.intent": "missing_item",
+   "payload.order_id": "ord_789",
+   "ticket.merged_into": null
+  },
+  "status": "pending",
+  "text": "The bread roll was missing."
+ },
+ "rules": [
+  "r6"
+ ]
+}

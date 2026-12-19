@@ -1,0 +1,35 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-r5-r5-swap-clear",
+ "row": {
+  "at": "2023-10-27T10:00:00+00:00",
+  "fx": [
+   {
+    "args": {
+     "subscription_id": "sub-abc"
+    },
+    "e": "swap_meal"
+   }
+  ],
+  "id": "r5-swap-clear",
+  "rule": "r5",
+  "set": {
+   "payload.ticket_id": "t-101",
+   "snap.ticket.created_at": "2023-10-27T10:00:00+00:00",
+   "snap.ticket.text": "I want to swap my meal for next week",
+   "subscription.id": "sub-abc",
+   "ticket.merged_into": null
+  },
+  "status": "pending",
+  "text": "I want to swap my meal for next week"
+ },
+ "rules": [
+  "r5"
+ ]
+}

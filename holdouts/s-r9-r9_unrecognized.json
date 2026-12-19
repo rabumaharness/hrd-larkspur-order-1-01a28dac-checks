@@ -1,0 +1,33 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-r9-r9_unrecognized",
+ "row": {
+  "at": "2023-10-01T10:00:00+00:00",
+  "id": "r9_unrecognized",
+  "no": [
+   "refund",
+   "store_credit",
+   "skip_subscription",
+   "pause_subscription",
+   "cancel_subscription",
+   "update_address",
+   "swap_meal"
+  ],
+  "rule": "r9",
+  "set": {
+   "payload.ticket_id": "t_123",
+   "snap.ticket.text": "I have a question about your pricing plans",
+   "ticket.merged_into": null
+  },
+  "status": "pending"
+ },
+ "rules": [
+  "r9"
+ ]
+}

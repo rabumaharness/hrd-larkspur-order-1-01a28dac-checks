@@ -1,0 +1,32 @@
+{
+ "_by": {
+  "maker": "openai",
+  "model": "groq-examiner",
+  "mold_version": "1.0.0",
+  "provider": "groq",
+  "source": "model"
+ },
+ "id": "s-r3-t2",
+ "row": {
+  "at": "2026-12-19T23:59:59Z",
+  "fx": [
+   {
+    "args": {
+     "subscription_id": "sub_67890"
+    },
+    "e": "cancel_subscription"
+   }
+  ],
+  "id": "t2",
+  "rule": "r3",
+  "set": {
+   "subscription.id": "sub_67890",
+   "ticket.created_at": "2026-12-19T23:59:59Z",
+   "ticket.merged_into": null
+  },
+  "text": "Please cancel my box now."
+ },
+ "rules": [
+  "r3"
+ ]
+}

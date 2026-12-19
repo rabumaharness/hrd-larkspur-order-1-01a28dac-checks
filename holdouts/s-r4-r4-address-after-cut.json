@@ -1,0 +1,27 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-r4-r4-address-after-cut",
+ "row": {
+  "at": "2023-11-01T20:00:00+00:00",
+  "id": "r4-address-after-cut",
+  "no": [
+   "update_address"
+  ],
+  "set": {
+   "order.delivered_at": "2023-11-01T18:00:00+00:00",
+   "payload.intent": "address_change",
+   "snap.ticket.created_at": "2023-11-01T20:00:00+00:00",
+   "ticket.merged_into": null
+  },
+  "text": "Please update address, I moved."
+ },
+ "rules": [
+  "r4"
+ ]
+}

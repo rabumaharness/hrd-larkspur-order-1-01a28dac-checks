@@ -1,0 +1,59 @@
+{
+ "mold_version": "1.0.0",
+ "rules": {
+  "r1": [
+   "d-r1-t1-503",
+   "d-r1-t1-dup",
+   "d-r1-t1-inj",
+   "d-r1-t1-resend",
+   "s-r1-t1",
+   "s-r1-t2"
+  ],
+  "r10": [
+   "s-r10-r10-merged"
+  ],
+  "r11": [
+   "s-r11-r11-clear-catchall",
+   "s-r11-r11-no-intent-keywor"
+  ],
+  "r2": [
+   "d-r2-r2-pause-basic-503",
+   "d-r2-r2-pause-basic-dup",
+   "d-r2-r2-pause-basic-inj",
+   "d-r2-r2-pause-basic-resend",
+   "s-r2-r2-merged-ignore",
+   "s-r2-r2-pause-basic",
+   "s-r2-r2-skip-first"
+  ],
+  "r3": [
+   "s-r3-t1",
+   "s-r3-t2"
+  ],
+  "r4": [
+   "s-r4-r4-address-after-cut",
+   "s-r4-r4-address-before-cu",
+   "s-r4-r4-pause-intent-excl"
+  ],
+  "r5": [
+   "s-r5-r5-r4-precedence-che",
+   "s-r5-r5-swap-boundary",
+   "s-r5-r5-swap-clear"
+  ],
+  "r6": [
+   "s-r6-r6-above-threshold",
+   "s-r6-r6-below-threshold",
+   "s-r6-r6-clear-refund"
+  ],
+  "r7": [
+   "s-r7-r7-spoiled-photo-hig",
+   "s-r7-r7-spoiled-photo-low"
+  ],
+  "r8": [
+   "s-r8-r8-spoiled-no-photo"
+  ],
+  "r9": [
+   "s-r9-r9_unrecognized"
+  ]
+ },
+ "uncovered": []
+}

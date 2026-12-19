@@ -1,0 +1,30 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-r5-r5-r4-precedence-che",
+ "row": {
+  "at": "2023-10-27T10:00:00+00:00",
+  "id": "r5-r4-precedence-che",
+  "no": [
+   "swap_meal"
+  ],
+  "rule": "r5",
+  "set": {
+   "order.draft_cut_off": "2023-10-28T10:00:00+00:00",
+   "order.id": "ord-xyz",
+   "payload.ticket_id": "t-103",
+   "snap.ticket.created_at": "2023-10-27T10:00:00+00:00",
+   "snap.ticket.text": "I need to change address before the cutoff",
+   "ticket.merged_into": null
+  },
+  "text": "I need to change address before the cutoff"
+ },
+ "rules": [
+  "r5"
+ ]
+}

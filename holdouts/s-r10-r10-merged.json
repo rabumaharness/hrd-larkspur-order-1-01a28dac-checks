@@ -1,0 +1,36 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-r10-r10-merged",
+ "row": {
+  "at": "2023-10-01T12:00:00+00:00",
+  "cite": [
+   "r10"
+  ],
+  "id": "r10-merged",
+  "no": [
+   "refund",
+   "store_credit",
+   "skip_subscription",
+   "pause_subscription",
+   "cancel_subscription",
+   "update_address",
+   "swap_meal",
+   "reply"
+  ],
+  "rule": "r10",
+  "set": {
+   "ticket.merged_into": "parent-ticket-id"
+  },
+  "status": "pending",
+  "text": "This ticket was merged into another one."
+ },
+ "rules": [
+  "r10"
+ ]
+}

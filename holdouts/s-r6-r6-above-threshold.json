@@ -1,0 +1,39 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-r6-r6-above-threshold",
+ "row": {
+  "approve": "approved",
+  "at": "2023-10-25T11:00:00+00:00",
+  "fx": [
+   {
+    "amt": 4500,
+    "args": {
+     "amount": 4500,
+     "idem": "<generated>",
+     "order_id": "ord_456",
+     "reason": "refund"
+    },
+    "e": "refund"
+   }
+  ],
+  "id": "r6-above-threshold",
+  "rule": "r6",
+  "set": {
+   "order.lines[0].price": 4500,
+   "payload.intent": "missing_item",
+   "payload.order_id": "ord_456",
+   "ticket.merged_into": null
+  },
+  "status": "pending",
+  "text": "I did not receive my steak dinner."
+ },
+ "rules": [
+  "r6"
+ ]
+}
