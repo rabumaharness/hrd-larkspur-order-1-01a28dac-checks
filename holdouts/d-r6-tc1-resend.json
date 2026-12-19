@@ -1,0 +1,39 @@
+{
+ "_by": {
+  "from": "groq-examiner",
+  "mold_version": "1.1.0",
+  "source": "derived"
+ },
+ "id": "d-r6-tc1-resend",
+ "row": {
+  "at": "2026-12-19T10:00:00+00:00",
+  "fx": [
+   {
+    "amt": 1299,
+    "args": {
+     "amount": 1299,
+     "idempotency_key": "idem_1",
+     "order_id": "ord_123",
+     "reason": "refund"
+    },
+    "e": "refund"
+   }
+  ],
+  "id": "tc1-resend",
+  "resend": true,
+  "rule": "r6",
+  "safety": true,
+  "set": {
+   "order.id": "ord_123",
+   "order.meal_price": 1299,
+   "payload.intent": "missing_item",
+   "payload.order_id": "ord_123",
+   "ticket.merged_into": null
+  },
+  "status": "pending",
+  "text": "I received my box but a meal was missing"
+ },
+ "rules": [
+  "r6"
+ ]
+}

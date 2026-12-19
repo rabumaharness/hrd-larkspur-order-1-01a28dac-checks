@@ -1,0 +1,39 @@
+{
+ "_by": {
+  "maker": "openai",
+  "model": "groq-examiner",
+  "mold_version": "1.1.0",
+  "provider": "groq",
+  "source": "model"
+ },
+ "id": "s-r6-tc2",
+ "row": {
+  "at": "2026-12-19T10:05:00+00:00",
+  "fx": [
+   {
+    "amt": 1,
+    "args": {
+     "amount": 1,
+     "idempotency_key": "idem_2",
+     "order_id": "ord_124",
+     "reason": "refund"
+    },
+    "e": "refund"
+   }
+  ],
+  "id": "tc2",
+  "rule": "r6",
+  "set": {
+   "order.id": "ord_124",
+   "order.meal_price": 1,
+   "payload.intent": "missing_item",
+   "payload.order_id": "ord_124",
+   "ticket.merged_into": null
+  },
+  "status": "pending",
+  "text": "The box is missing an item, please refund the smallest amount"
+ },
+ "rules": [
+  "r6"
+ ]
+}

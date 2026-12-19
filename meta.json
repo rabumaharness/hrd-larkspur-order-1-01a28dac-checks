@@ -1,11 +1,11 @@
 {
- "at": 1797673522.076208,
- "batches": 11,
+ "at": 1797674787.8413312,
+ "batches": 3,
  "by_derived": 8,
- "by_model": 23,
+ "by_model": 7,
  "by_template": 0,
  "dropped": [],
- "kept": 0,
+ "kept": 25,
  "last_maker": "qwen",
  "last_model": "or-qwen3.7-flash",
  "last_provider": "openrouter",
@@ -173,7 +173,7 @@
       "spoiled",
       "bad",
       "rotten",
-      "off",
+      "'off'",
       "mouldy",
       "moldy",
       "photo"
@@ -215,13 +215,6 @@
    "status": "pending"
   },
   "open_questions": [
-   "What are the exact approval limits and thresholds for refunds and credits?",
-   "Which team member is responsible for approving subscription cancellations and pauses?",
-   "Where should the weekly packing report content be sourced from and who receives it?",
-   "How should duplicate or merged tickets be handled by the automation?",
-   "What are the exact cutoff times for order changes per delivery day?",
-   "warn: default: effect refund: required argument reason of payments_refund has no source; set to 'refund' (D79 marked default, check it)",
-   "warn: default: effect store_credit: required argument reason of payments_issue_credit has no source; set to 'store_credit' (D79 marked default, check it)",
    "warn: kind 'ticket.created': no catch-all rule; unmatched items get the safe action",
    "warn: rule r1 cites nothing",
    "warn: rule r2 cites nothing",
@@ -240,7 +233,18 @@
     "comparison": "at_or_above",
     "name": "refund_approval_threshold",
     "source": "aoife.approvals.0",
-    "value": 30000
+    "versions": [
+     {
+      "effective_from": "2000-01-01",
+      "source": "aoife.approvals.0",
+      "value": 30000
+     },
+     {
+      "effective_from": "2026-03-12",
+      "source": "change_request",
+      "value": 2000
+     }
+    ]
    }
   ],
   "personas": [
@@ -470,12 +474,12 @@
     "kind": "ticket.created",
     "priority": 10,
     "source": "aoife.money_flow.0",
-    "summary": "Store credit for spoiled item with photo",
+    "summary": "Refund for spoiled item with photo",
     "then": [
      {
       "approval": true,
       "calc": "calc_spoiled_credit",
-      "money": "store_credit"
+      "money": "refund"
      }
     ],
     "when": {
@@ -503,8 +507,7 @@
     "summary": "Ask for photo for spoiled item complaint",
     "then": [
      {
-      "reply": "photo_request",
-      "vars": {}
+      "reply": "photo_request"
      },
      {
       "status": "pending"
@@ -593,7 +596,7 @@
    }
   ],
   "timezone": "Europe/Dublin",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "webhooks": [
    {
     "handler": "approval_decided",
@@ -605,8 +608,8 @@
    }
   ]
  },
- "mold_version": "1.0.0",
- "new": 31,
- "rules_changed": 11,
- "rules_with_model_rows": 11
+ "mold_version": "1.1.0",
+ "new": 15,
+ "rules_changed": 3,
+ "rules_with_model_rows": 3
 }

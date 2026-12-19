@@ -1,0 +1,39 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.1.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-r7-r7-clear-refund",
+ "row": {
+  "at": "2023-10-05T10:00:00+00:00",
+  "fx": [
+   {
+    "amt": 1500,
+    "args": {
+     "amount": 1500,
+     "idempotency_key": null,
+     "order_id": "ord_456",
+     "reason": "refund"
+    },
+    "e": "refund"
+   }
+  ],
+  "id": "r7-clear-refund",
+  "rule": "r7",
+  "set": {
+   "order.lines[0].price_cents": 1500,
+   "payload.order_id": "ord_456",
+   "payload.ticket_id": "t_123",
+   "snap.ticket.created_at": "2023-10-05T10:00:00+00:00",
+   "snap.ticket.text": "The lettuce in my box was completely spoiled and slimy. I have taken a photo of it.",
+   "ticket.merged_into": null
+  },
+  "text": "The lettuce in my box was completely spoiled and slimy. I have taken a photo of it."
+ },
+ "rules": [
+  "r7"
+ ]
+}

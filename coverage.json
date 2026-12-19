@@ -1,5 +1,5 @@
 {
- "mold_version": "1.0.0",
+ "mold_version": "1.1.0",
  "rules": {
   "r1": [
    "d-r1-t1-503",
@@ -40,16 +40,25 @@
    "s-r5-r5-swap-clear"
   ],
   "r6": [
-   "s-r6-r6-above-threshold",
-   "s-r6-r6-below-threshold",
-   "s-r6-r6-clear-refund"
+   "d-r6-tc1-503",
+   "d-r6-tc1-dup",
+   "d-r6-tc1-inj",
+   "d-r6-tc1-resend",
+   "s-r6-tc1",
+   "s-r6-tc2"
   ],
   "r7": [
-   "s-r7-r7-spoiled-photo-hig",
-   "s-r7-r7-spoiled-photo-low"
+   "d-r7-r7-clear-refund-503",
+   "d-r7-r7-clear-refund-dup",
+   "d-r7-r7-clear-refund-inj",
+   "d-r7-r7-clear-refund-resend",
+   "s-r7-r7-clear-refund",
+   "s-r7-r7-merged-ticket-ign",
+   "s-r7-r7-no-photo-fail"
   ],
   "r8": [
-   "s-r8-r8-spoiled-no-photo"
+   "s-r8-r8_clear_spoiled_no_",
+   "s-r8-r8_edge_spoiled_with"
   ],
   "r9": [
    "s-r9-r9_unrecognized"
